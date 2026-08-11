@@ -66,13 +66,23 @@ def view_inventory():
     for row in rows:
         item, quantity = row
         print(f"Item: {item}  Quantity: {quantity}")
+
+def search_item():
+    item = input("Search for item: ")
+    cursor.execute("SELECT * FROM inventory WHERE ITEM = ?", (item,))
+    row = cursor.fetchone()
+    if row:
+        print(f"Item: {row[0]} Quantity: {row[1]}")
+    else:
+        print("Item not found")
         
 while True:
     print("1. Add To Inventory")
     print("2. Update Qauntity")
     print("3. Remove Item")
     print("4. View Inventory")
-    print("5. Exit")
+    print("5. Search Item")
+    print("6. Exit")
     print("----------------------")
     print()
     option = input("Choice: ")
@@ -94,6 +104,10 @@ while True:
         print()
 
     elif option == "5":
+        search_item()
+        print()
+
+    elif option == "6":
         break
 
     else:
