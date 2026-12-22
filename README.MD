@@ -1,12 +1,13 @@
 # Inventory Manager
 
-A simple command-line inventory tracker built with Python and SQLite. Add items, update quantities, remove items, and view your full inventory — all stored persistently in a local database.
+A simple command-line inventory tracker built with Python and SQLite. Add items, update quantities, remove items, search, and view your full inventory — all stored persistently in a local database.
 
 ## Features
 
 - **Add items** to the inventory with a name and quantity
 - **Update quantities** for existing items
 - **Remove items** from the inventory
+- **Search** for an item by name
 - **View** the complete inventory at any time
 - Data persists between runs via a local SQLite database (`inventory.db`)
 - Input validation ensures quantities are always valid integers
@@ -21,33 +22,34 @@ No external dependencies — `sqlite3` is part of the Python standard library.
 
 Run the script from your terminal:
 
-\`\`\`bash
-python inventory.py
-\`\`\`
+```bash
+python3 inventory_tracker.py
+```
 
 You'll be greeted with a menu:
 
-\`\`\`
+```
 1. Add To Inventory
 2. Update Quantity
 3. Remove Item
 4. View Inventory
-5. Exit
+5. Search Item
+6. Exit
 ----------------------
-\`\`\`
+```
 
 Enter the number for the action you'd like to take and follow the prompts.
 
 ## Example
 
-\`\`\`
+```
 Choice: 1
 Item: Apples
 Quantity: 50
 
 Choice: 4
 Item: Apples  Quantity: 50
-\`\`\`
+```
 
 ## How It Works
 

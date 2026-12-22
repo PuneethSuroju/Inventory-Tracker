@@ -78,7 +78,7 @@ def search_item():
         
 while True:
     print("1. Add To Inventory")
-    print("2. Update Qauntity")
+    print("2. Update Quantity")
     print("3. Remove Item")
     print("4. View Inventory")
     print("5. Search Item")
